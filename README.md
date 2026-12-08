@@ -1,4 +1,4 @@
-# Auth Log Analyzer
+# Auth Log Analyzer.
 
 A Python tool that parses server authentication logs, detects repeated failed-login anomalies, and generates a structured Markdown security incident report with severity flags.
 
