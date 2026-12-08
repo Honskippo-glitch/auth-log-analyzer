@@ -1,3 +1,0 @@
-# One domain per line. Only list sites you own or are authorised to assess.
-example.org
-example.com
